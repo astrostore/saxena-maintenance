@@ -1,9 +1,10 @@
+<!DOCTYPE html>
 <html>
 <head>
     <meta charset="UTF-8">
     <title>Under Maintenance</title>
     <style>
-        body { font-family: Arial, sans-serif; text-align: center; padding: 50px; }
+        body { font-family: Arial, sans-serif; text-align: center; padding: 50px; background: #f8fafc; }
         h1 { color: #1a56db; }
         p { color: #4b5563; margin: 20px 0; }
         .container { max-width: 600px; margin: 0 auto; }
@@ -16,13 +17,4 @@
         <p>— <strong>Saxena & Singh</strong></p>
     </div>
 </body>
-</html>`;
-    
-    return new Response(html, {
-      headers: { 
-        "Content-Type": "text/html",
-        "Cache-Control": "no-cache"
-      }
-    });
-  },
-};
+</html>
