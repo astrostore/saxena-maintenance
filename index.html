@@ -1,0 +1,28 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Under Maintenance</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; padding: 50px; }
+        h1 { color: #1a56db; }
+        p { color: #4b5563; margin: 20px 0; }
+        .container { max-width: 600px; margin: 0 auto; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚧 Under Maintenance</h1>
+        <p>We are currently upgrading our systems to serve you better.<br>We'll be back shortly.</p>
+        <p>— <strong>Saxena & Singh</strong></p>
+    </div>
+</body>
+</html>`;
+    
+    return new Response(html, {
+      headers: { 
+        "Content-Type": "text/html",
+        "Cache-Control": "no-cache"
+      }
+    });
+  },
+};
